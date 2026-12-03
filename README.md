@@ -1,4 +1,4 @@
-### Yeo Jin Hong (Kaiden)
+# Yeo Jin Hong (Kaiden)
 
 Robotics Engineering student at Xiamen University Malaysia (BEng, class of 2029).
 I build small robots and the software around them: embedded C on ESP32, Python, ROS, OpenCV,
